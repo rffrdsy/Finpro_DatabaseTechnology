@@ -9,6 +9,7 @@
 * **GitHub Repository:** [rffrdsy/Finpro_DatabaseTechnology](https://github.com/rffrdsy/Finpro_DatabaseTechnology)
 * **Deployed Website:** [sunib-game-store-vercel.vercel.app](https://sunib-game-store-vercel.vercel.app/)
 * **Presentation Video:** [YouTube Video](https://youtu.be/wGZwWIfLDYA?si=u37Jb1ICiERkUIG3)
+* **Presentation Slide:** [Figma_Presentation](https://www.figma.com/proto/98tyYOxMh8JlZcOigvg9hg/Finpro_Database?node-id=133-60&t=iztmsEQBdv9rIBtV-0&scaling=contain&content-scaling=fixed&page-id=126%3A62)
 
 ---
 
